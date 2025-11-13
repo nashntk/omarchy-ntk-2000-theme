@@ -1,0 +1,158 @@
+@import "../../../../../../../.config/omarchy/current/theme/walker.css";
+
+* {
+  all: unset;
+}
+
+* {
+  font-family: "Microsoft Sans Serif";
+  font-size: 14px;
+  /* color: @text; */
+}
+
+.window {
+  min-width: 300px;
+  max-width: 300px;
+}
+
+.titlebar {
+  background-color: #3a6ea5;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  /* border-bottom: 1px solid #444; */
+  padding: 6px;
+}
+
+scrollbar {
+  opacity: 0;
+}
+
+.normal-icons {
+  -gtk-icon-size: 10px;
+}
+
+.large-icons {
+  -gtk-icon-size: 25px;
+}
+
+.box-wrapper {
+  /* width: 100px;
+  background-color: #000000; */
+  background: alpha(@base, 0.95);
+  /* padding: 20px; */
+  border: 2px solid @border;
+  border-radius: 5px;
+}
+
+.preview-box {
+}
+
+.box {
+  color:#000000
+}
+
+.search-label{
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.search-container {
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 5px;
+}
+
+.input placeholder {
+  opacity: 0.5;
+  /* padding: 4px; */
+  /* margin-left: 10px; */
+}
+
+.input {
+  padding: 5px;
+  background: #ffffff;
+  border-top: 1px solid black;
+	border-left: 1px solid black;
+	border-right: 1px solid white;
+	border-bottom: 1px solid white;
+
+  border-radius: 3px;
+    
+	box-shadow:
+		inset 1px 1px 0px #9e9a91,
+		inset 0 0 0 transparent;	
+
+  /* margin: 8px; */
+  /* padding: 5px; */
+}
+
+.input:focus,
+.input:active {
+  box-shadow: none;
+  outline: none;
+}
+
+.content-container {
+}
+
+.placeholder {
+}
+
+.scroll {
+}
+
+.list {
+}
+
+child,
+child > * {
+}
+
+child:hover .item-box {
+}
+
+child:selected .item-box {
+}
+
+child:selected .item-box * {
+  color: @selected-text;
+}
+
+.item-box {
+  padding-left: 8px;
+}
+
+.item-text-box {
+  all: unset;
+  padding: 7px 0;
+}
+
+.item-text {
+}
+
+.item-subtext {
+  font-size: 0px;
+  min-height: 0px;
+  margin: 0px;
+  padding: 0px;
+}
+
+.item-image {
+  margin-right: 0px;
+  -gtk-icon-transform: scale(1);
+}
+
+.current {
+  font-style: italic;
+}
+
+.keybind-hints {
+  background: @background;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.preview {
+  background: @background;
+}
